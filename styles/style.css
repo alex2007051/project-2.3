@@ -1,1 +1,12 @@
+@import url('fonts.css');
+@import url('reset.css');
+@import url('layout.css');
+@import url('pointer.css');
 
+:root {
+  --ink: #191914;
+  --lilac: #c4b5e0;
+  --lime: #beed94;
+  --paper: #e7e2d4;
+  --gutter: clamp(24px,4.17vw,60px);
+}
